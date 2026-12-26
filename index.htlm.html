@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Célula Interactiva 3D</title>
+  <!-- Script oficial de Google Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+      background-color: #1f2937;
+      border-bottom: 1px solid #374151;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    model-viewer {
+      width: 100%;
+      flex: 1;
+      background-color: #111827;
+      --poster-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modelo 3D: Partes de la Célula</h1>
+  </header>
+
+  <!-- Pega aquí tu etiqueta <model-viewer> exportada del editor -->
+  
+<model-viewer src="virtopsia_arma_blanca_corazon.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="-5.212692037688738m 71.51139133829628m 2.1737001975152204m" data-normal="0.2014714116783304m 0.4778588436060406m 0.8550205821287803m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">arteria aorta</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="39.3755341736089m 41.073914976841245m -3.9261806635218974m" data-normal="0.3664753043283331m 0.455229404108794m 0.8114567400374513m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">venas pulmonar</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="25.901439160923285m 23.731707878333044m 28.48153623926156m" data-normal="0.48274214822115985m 0.39226722856830876m 0.7829983650826853m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">aurícula izquierda</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="28.95974345332893m -7.365233593830901m 43.30603494590845m" data-normal="0.2636394995736283m 0.4278619064262163m 0.8645394168537895m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">ventrículo izquierdo</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="19.51827953621271m -56.433425723368416m 45.981901208591275m" data-normal="0.13641065219443543m -0.4443459048207054m 0.8854088608303835m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">ápex</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="-25.119681849057073m 92.17667769405186m -0.3319288396634903m" data-normal="0.04911888590611177m 0.12053412424199565m 0.9914932475516702m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">vena cava superior</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
+
+</body>
+</html>
